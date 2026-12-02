@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/revin99/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/revin99/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/revin99/Leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/revin99/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/revin99/Leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/revin99/Leetcode-solutions/tree/master/0706-design-hashmap) |
 | [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/revin99/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/revin99/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/revin99/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/revin99/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/revin99/Leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/revin99/Leetcode-solutions/tree/master/0706-design-hashmap) |
 | [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/revin99/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/revin99/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/revin99/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/revin99/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/revin99/Leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/revin99/Leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -59,10 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/revin99/Leetcode-solutions/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/revin99/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/revin99/Leetcode-solutions/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/revin99/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -110,4 +115,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/revin99/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/revin99/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/revin99/Leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
