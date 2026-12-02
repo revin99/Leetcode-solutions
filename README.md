@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/revin99/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0705-design-hashset](https://github.com/revin99/Leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/revin99/Leetcode-solutions/tree/master/0706-design-hashmap) |
+| [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/revin99/Leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/revin99/Leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## Hash Table
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/revin99/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0705-design-hashset](https://github.com/revin99/Leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/revin99/Leetcode-solutions/tree/master/0706-design-hashmap) |
+| [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Sorting
 |  |
 | ------- |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/revin99/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/revin99/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/revin99/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/revin99/Leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/revin99/Leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## String
@@ -41,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/revin99/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/revin99/Leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/revin99/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/revin99/Leetcode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 ## Trie
 |  |
@@ -94,4 +98,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/revin99/Leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/revin99/Leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
