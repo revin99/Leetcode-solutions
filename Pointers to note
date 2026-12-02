@@ -47,4 +47,15 @@ map.forEach((key, value) -> {
 });
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
+#4 JAVA - How to sort map with descending order for key
+
+
+Example map ->  Map<Integer,Integer> fq = new HashMap<>();
+
+Convert Map to List and then sort List
+
+List<Map.Entry<Integer,Integer>> lst = new ArrayList<>(fq.entrySet());
+lst.sort((a,b) -> b.getValue().compareTo(a.getValue()));
+
+----------------------------------------------------------------------------------------------------------------------------------------------
 
