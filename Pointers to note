@@ -58,4 +58,11 @@ List<Map.Entry<Integer,Integer>> lst = new ArrayList<>(fq.entrySet());
 lst.sort((a,b) -> b.getValue().compareTo(a.getValue()));
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
+#5 JAVA - Create an array of list of fixed size n
+
+List<Integer>[] arr = new ArrayList[n+1];
+for(int i=0;i<=n;i++){
+    arr[i]=new ArrayList<>();
+}
+----------------------------------------------------------------------------------------------------------------------------------------------
 
