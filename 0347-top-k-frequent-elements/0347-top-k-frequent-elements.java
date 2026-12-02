@@ -1,21 +1,31 @@
 class Solution {
     public int[] topKFrequent(int[] nums, int k) {
+        int n = nums.length;
+        List<Integer>[] arr = new ArrayList[n+1];
+        for(int i=0;i<=n;i++){
+            arr[i]=new ArrayList<>();
+        }
+
         Map<Integer,Integer> fq = new HashMap<>();
-        for(int i=0;i<nums.length;i++){
+        for(int i=0;i<n;i++){
             fq.put(nums[i],fq.getOrDefault(nums[i],0)+1);
         }
-        List<Map.Entry<Integer,Integer>> lst = new ArrayList<>(fq.entrySet());
+        for(Map.Entry<Integer,Integer> entry: fq.entrySet())
+        {
+            int val = entry.getKey(); int freq = entry.getValue();
+            arr[freq].add(val);
+        }
 
-
-        lst.sort((a,b) -> b.getValue().compareTo(a.getValue()));
-
-        // for(int i=0;i<lst.size();i++){
-        //     System.out.println(lst.get(i).getKey() + " " + lst.get(i).getValue());
-        // }
-
-        int[] ans = new int[k];
-        for(int i=0;i<k;i++){
-            ans[i]=lst.get(i).getKey();
+        int[] ans = new int[k]; int idx=0;
+        for(int i=n;i>=0;i--)
+        {
+            if(!arr[i].isEmpty()){
+                for(int j=0;j<arr[i].size();j++)
+                {
+                    ans[idx]=arr[i].get(j); idx++;
+                    if(idx==k) return ans;
+                }
+            }
         }
         return ans;
     }
